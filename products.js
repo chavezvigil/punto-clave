@@ -330,8 +330,8 @@ window.PRODUCTS = [
         "originalPrice": 6200,
         "category": "Otros",
         "condition": "Usado - Buen estado",
-        "availability": "Disponible",
-        "date": "2026-09-27",
+        "availability": "Oculto",
+        "date": "2026-12-13",
         "description": "🔥 ¡EN VENTA: HYUNDAI VELOSTER 2014! \n\n🔥Deportivo, moderno y súper económico.\n✨ Condición: ¡En perfectas condiciones mecánicas y estéticas, listo para traspaso inmediato!\n\n📋 Detalles del vehículo:Año: 2014Transmisión: Estándar / Mecánico (6 velocidades + retroceso)   \n\nEncendido: Botón de arranque (Push Start)   \nInterior: Asientos de cuero, pantalla táctil con mandos al timón   \nRines: Especiales de fábrica   \nColor: Plateado   \nAire acondicionado funcionando al 100% \n\n❄️Cero fugas, suspensión suave y manejo impecable.\n💰 Precio: $6,000\n📲 Para más información o coordinar cita para verlo:Llama o escribe por WhatsApp al: +503 7398 3504",
         "images": [
             "productos/HYUNDAI%20VELOSTER%202014/WhatsApp_Image_2026-09-19_at_2.31.33_PM__2_.jpeg",
