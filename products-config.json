@@ -319,6 +319,22 @@
                 "productos/Columpio%20Doble%20de%20Madera/WhatsApp_Image_2026-12-08_at_3.01.25_PM.jpeg",
                 "productos/Columpio%20Doble%20de%20Madera/WhatsApp_Image_2026-12-08_at_3.01.39_PM.jpeg"
             ]
+        },
+        "Par de Sillas de Madera": {
+            "title": "Par de Sillas de Madera",
+            "price": 25,
+            "originalPrice": 40,
+            "category": "Hogar",
+            "condition": "Usado - Buen estado",
+            "availability": "Disponible",
+            "description": "Se vende par de sillas de madera sólida real en tono rústico oscuro, muy firmes, estables y resistentes.\n\n✅ Madera maciza en buen estado (excelente durabilidad, no es MDF).\n✅ Diseño minimalista con respaldo calado central.\n✅ Ideales para corredor, sala exterior, terraza o comedor auxiliar.\n\n📍 Entrega en Santa Ana: Zona La Constancia (abajo del Ministerio de Hacienda).\n💬 Precio: $25 por las dos sillas.\n📞 Llamadas o WhatsApp directo al: 6309-9820.",
+            "date": "2026-12-13",
+            "images": [
+                "productos/Par%20de%20Sillas%20de%20Madera/Gemini_Generated_Image_lu7c1blu7c1blu7c.jpeg",
+                "productos/Par%20de%20Sillas%20de%20Madera/WhatsApp_Image_2026-12-08_at_2.43.10_PM__1_.jpeg",
+                "productos/Par%20de%20Sillas%20de%20Madera/WhatsApp_Image_2026-12-08_at_2.43.11_PM__1_.jpeg",
+                "productos/Par%20de%20Sillas%20de%20Madera/WhatsApp_Image_2026-12-08_at_2.43.11_PM.jpeg"
+            ]
         }
     }
 }
