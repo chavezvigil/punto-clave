@@ -367,7 +367,7 @@ window.PRODUCTS = [
         "originalPrice": 40,
         "category": "Hogar",
         "condition": "Usado - Buen estado",
-        "availability": "Disponible",
+        "availability": "Oculto",
         "date": "2026-12-13",
         "description": "Se vende par de sillas de madera sólida real en tono rústico oscuro, muy firmes, estables y resistentes.\n\n✅ Madera maciza en buen estado (excelente durabilidad, no es MDF).\n✅ Diseño minimalista con respaldo calado central.\n✅ Ideales para corredor, sala exterior, terraza o comedor auxiliar.\n\n📍 Entrega en Santa Ana: Zona La Constancia (abajo del Ministerio de Hacienda).\n💬 Precio: $25 por las dos sillas.\n📞 Llamadas o WhatsApp directo al: 6309-9820.",
         "images": [
