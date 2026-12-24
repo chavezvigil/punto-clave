@@ -808,14 +808,21 @@ h1, h2, h3, h4, .store-badge {
     left: 0;
     width: 100%;
     height: 100%;
-    background-color: rgba(15, 23, 42, 0.7);
-    backdrop-filter: blur(8px);
+    background-color: rgba(15, 23, 42, 0.72);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
     z-index: 200;
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 1rem;
+    padding: 1.5rem;
     animation: fadeIn 0.25s ease-out;
+}
+
+@media (max-width: 768px) {
+    .modal-overlay {
+        padding: 0.75rem;
+    }
 }
 
 @keyframes fadeIn {
@@ -825,13 +832,24 @@ h1, h2, h3, h4, .store-badge {
 
 .modal-container {
     width: 100%;
-    max-width: 900px;
+    max-width: 1160px;
     max-height: 90vh;
-    border-radius: var(--radius-lg);
+    border-radius: 20px;
     position: relative;
     overflow-y: auto;
     animation: slideUp 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.15);
     scrollbar-width: thin;
+    box-shadow: 0 28px 70px -12px rgba(0, 0, 0, 0.45), 0 0 0 1px var(--glass-border);
+}
+
+.light-theme .modal-container {
+    background-color: #ffffff;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+.dark-theme .modal-container {
+    background-color: rgba(15, 23, 42, 0.96);
+    border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 @keyframes slideUp {
@@ -843,13 +861,13 @@ h1, h2, h3, h4, .store-badge {
     position: absolute;
     top: 1rem;
     right: 1rem;
-    width: 36px;
-    height: 36px;
+    width: 34px;
+    height: 34px;
     border-radius: var(--radius-full);
-    background-color: var(--glass-bg);
+    background-color: transparent;
     border: 1px solid var(--glass-border);
-    color: var(--text-primary);
-    font-size: 1.1rem;
+    color: var(--text-secondary);
+    font-size: 0.95rem;
     cursor: pointer;
     display: flex;
     align-items: center;
@@ -867,7 +885,7 @@ h1, h2, h3, h4, .store-badge {
 
 .modal-content {
     display: grid;
-    grid-template-columns: 1.1fr 1fr;
+    grid-template-columns: 1.4fr 1fr;
     height: 100%;
 }
 
@@ -879,39 +897,53 @@ h1, h2, h3, h4, .store-badge {
 
 /* Galería en Modal */
 .modal-gallery {
-    padding: 2rem;
+    padding: 1.25rem;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     border-right: 1px solid var(--glass-border);
-    background-color: rgba(15, 23, 42, 0.05);
+    background-color: #f1f5f9;
+    min-height: 0;
+}
+
+.dark-theme .modal-gallery {
+    background-color: #0b1120;
 }
 
 @media (max-width: 768px) {
     .modal-gallery {
         border-right: none;
         border-bottom: 1px solid var(--glass-border);
-        padding: 1.5rem 1.5rem 1rem 1.5rem;
+        padding: 1rem 1rem 0.85rem 1rem;
     }
 }
 
 .slider-wrapper {
     position: relative;
     width: 100%;
-    aspect-ratio: 1;
-    border-radius: var(--radius-md);
+    height: 100%;
+    min-height: 0;
+    flex: 1;
+    border-radius: 14px;
     overflow: hidden;
-    box-shadow: 0 4px 20px var(--card-shadow);
     background: linear-gradient(90deg, rgba(30, 41, 59, 0.6) 25%, rgba(51, 65, 85, 0.8) 50%, rgba(30, 41, 59, 0.6) 75%);
     background-size: 200% 100%;
     animation: skeleton-shimmer 1.5s infinite ease-in-out;
 }
 
-[data-theme="light"] .slider-wrapper {
+.light-theme .slider-wrapper {
     background: linear-gradient(90deg, #e2e8f0 25%, #f1f5f9 50%, #e2e8f0 75%);
     background-size: 200% 100%;
     animation: skeleton-shimmer 1.5s infinite ease-in-out;
+}
+
+@media (max-width: 768px) {
+    .slider-wrapper {
+        aspect-ratio: 1;
+        height: auto;
+        flex: none;
+    }
 }
 
 .image-slider {
@@ -924,10 +956,15 @@ h1, h2, h3, h4, .store-badge {
 .image-slider img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
+    background-color: #f1f5f9;
     flex-shrink: 0;
     opacity: 0;
     transition: opacity 0.35s ease-out;
+}
+
+.dark-theme .image-slider img {
+    background-color: #0b1120;
 }
 
 .image-slider img.img-loaded {
@@ -938,12 +975,13 @@ h1, h2, h3, h4, .store-badge {
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
-    width: 40px;
-    height: 40px;
+    width: 38px;
+    height: 38px;
     border-radius: var(--radius-full);
-    background-color: rgba(15, 23, 42, 0.6);
-    backdrop-filter: blur(4px);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    background-color: rgba(15, 23, 42, 0.62);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
     color: white;
     font-size: 0.9rem;
     font-weight: bold;
@@ -951,6 +989,7 @@ h1, h2, h3, h4, .store-badge {
     display: flex;
     align-items: center;
     justify-content: center;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
     transition: var(--transition-bounce);
     z-index: 2;
 }
@@ -958,97 +997,127 @@ h1, h2, h3, h4, .store-badge {
 .slider-btn:hover {
     background-color: var(--accent);
     border-color: var(--accent);
+    transform: translateY(-50%) scale(1.06);
 }
 
 .slider-btn.prev {
-    left: 10px;
+    left: 12px;
 }
 
 .slider-btn.next {
-    right: 10px;
+    right: 12px;
 }
 
 .slider-dots {
     display: flex;
-    gap: 0.5rem;
-    margin-top: 1rem;
+    gap: 0.45rem;
+    margin-top: 0.85rem;
     justify-content: center;
     flex-wrap: wrap;
+    flex-shrink: 0;
 }
 
 .dot {
-    width: 8px;
-    height: 8px;
+    width: 7px;
+    height: 7px;
     border-radius: var(--radius-full);
     background-color: var(--text-muted);
+    opacity: 0.4;
     cursor: pointer;
     transition: var(--transition-smooth);
 }
 
+.dot:hover {
+    opacity: 0.8;
+}
+
 .dot.active {
     background-color: var(--accent);
-    width: 20px;
+    opacity: 1;
+    width: 22px;
 }
 
 /* Info en Modal */
 .modal-info {
-    padding: 2rem;
+    padding: 1.5rem 1.75rem;
     display: flex;
     flex-direction: column;
 }
 
+@media (max-width: 960px) {
+    .modal-info {
+        padding: 1.35rem 1.4rem;
+    }
+    .modal-gallery {
+        padding: 1rem;
+    }
+}
+
 @media (max-width: 768px) {
     .modal-info {
-        padding: 1.5rem;
+        padding: 1.25rem;
     }
 }
 
 .tags-row {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.5rem;
-    margin-bottom: 1rem;
+    gap: 0.4rem;
+    margin-bottom: 0.75rem;
+    padding-right: 2.5rem;
+}
+
+.modal-info .badge {
+    font-size: 0.68rem;
+    padding: 0.25rem 0.6rem;
 }
 
 .product-modal-title {
-    font-size: 1.8rem;
-    font-weight: 800;
-    line-height: 1.3;
-    margin-bottom: 0.8rem;
+    font-size: 1.4rem;
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -0.015em;
+    margin-bottom: 0.5rem;
     color: var(--text-primary);
+}
+
+.price-row {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.6rem;
 }
 
 .product-modal-price {
     font-family: 'Outfit', sans-serif;
-    font-size: 2rem;
+    font-size: 1.6rem;
     font-weight: 800;
     color: var(--text-primary);
 }
 
 .product-modal-original-price {
     font-family: 'Outfit', sans-serif;
-    font-size: 1.3rem;
+    font-size: 1rem;
     text-decoration: line-through;
     color: var(--text-muted);
-    margin-left: 0.8rem;
 }
 
 .description-container {
-    margin: 1.5rem 0;
+    margin: 1rem 0;
     border-top: 1px solid var(--glass-border);
-    padding-top: 1.5rem;
+    padding-top: 1rem;
 }
 
 .description-container h3 {
-    font-size: 1rem;
+    font-size: 0.74rem;
     text-transform: uppercase;
-    letter-spacing: 0.05em;
+    letter-spacing: 0.08em;
     color: var(--text-muted);
-    margin-bottom: 0.6rem;
+    margin-bottom: 0.5rem;
 }
 
 .product-modal-description {
-    font-size: 1rem;
+    font-size: 0.9rem;
     line-height: 1.6;
     color: var(--text-secondary);
     white-space: pre-line;
@@ -1056,22 +1125,36 @@ h1, h2, h3, h4, .store-badge {
 
 .modal-actions {
     display: grid;
-    grid-template-columns: 1.2fr 1fr;
-    gap: 0.8rem;
+    grid-template-columns: 1.15fr 1fr;
+    gap: 0.75rem;
     margin-top: auto;
     padding-top: 1rem;
+    border-top: 1px solid var(--glass-border);
+}
+
+.modal-actions .btn {
+    padding: 0.78rem 1rem;
+    border-radius: 12px;
+    font-size: 0.88rem;
+    white-space: nowrap;
 }
 
 @media (max-width: 480px) {
     .modal-actions {
         grid-template-columns: 1fr;
     }
+    .product-modal-title {
+        font-size: 1.3rem;
+    }
+    .product-modal-price {
+        font-size: 1.5rem;
+    }
 }
 
 @media (min-width: 769px) {
     .modal-container {
-        height: 600px;
-        max-height: 85vh;
+        height: 660px;
+        max-height: 88vh;
         overflow-y: hidden;
         display: flex;
         flex-direction: column;
@@ -1092,10 +1175,28 @@ h1, h2, h3, h4, .store-badge {
     .description-container {
         flex-grow: 1;
         overflow-y: auto;
-        padding-right: 0.8rem;
-        margin: 1rem 0;
-        padding-top: 1rem;
+        padding-right: 0.75rem;
+        margin: 0.9rem 0;
+        padding-top: 0.9rem;
         scrollbar-width: thin;
+        scrollbar-color: rgba(148, 163, 184, 0.4) transparent;
+    }
+
+    .description-container::-webkit-scrollbar {
+        width: 5px;
+    }
+
+    .description-container::-webkit-scrollbar-track {
+        background: transparent;
+    }
+
+    .description-container::-webkit-scrollbar-thumb {
+        background-color: rgba(148, 163, 184, 0.35);
+        border-radius: 9999px;
+    }
+
+    .description-container::-webkit-scrollbar-thumb:hover {
+        background-color: rgba(148, 163, 184, 0.6);
     }
 }
 
